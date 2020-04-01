@@ -17,7 +17,9 @@
 |title   | string  | not null, indexed|
 |description     | string  | not null|
 |genres     | string  | not null|
+|type    | string  | not null| (TV Show / Movie)
 |video link    | string  | not null|
+|runtime   | integer  | not null|
 |ratings    | integer  | |
 |cast/characters     | string  | not null|
 |created_at|datetime|not null|
