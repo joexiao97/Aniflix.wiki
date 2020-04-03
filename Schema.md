@@ -19,6 +19,7 @@
 |genres     | string  | not null|
 |type    | string  | not null| (TV Show / Movie)
 |runtime   | integer  | not null|
+|release_date   | date  | not null|
 |ratings    | integer  | |
 |cast/characters     | string  | not null|
 |created_at|datetime|not null|
