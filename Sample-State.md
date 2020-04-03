@@ -6,11 +6,10 @@
                 id: 1,
                 title: "Kimetsu No Yaiba",
                 description: Fighting Demons to protect and save his sister,
-                year: 04/06/2019,
+                release_date: 04/06/2019,
                 genres: ["action", "adventure", "fantasy", "comedy"],
-                video_link: ,
                 rating: 10.0,
-                cast/characters: ["Kamado, Tanjirou", "Kamado, Nezuko", "Agatsuma, Zenitsu", "Hashibira, Inosuke"]
+                cast_characters: ["Kamado, Tanjirou", "Kamado, Nezuko", "Agatsuma, Zenitsu", "Hashibira, Inosuke"]
                 type: "Tv series",
                 runtime: 22 (minutes per episode)
             },
@@ -18,9 +17,8 @@
                 id: 2,
                 title: "Hunter x Hunter (2011)",
                 description: Gon Journeys to find his father,
-                year: 10,02,2011,
+                release_date: 10/02/2011,
                 genres: ["action", "adventure", "fantasy", "comedy"],
-                video_link: ,
                 rating: 10.0,
                 cast/characters: ["Freecss, Gon", "Zoldyck, Killua", "Morow, Hisoka", "Paladiknight, Leorio"]
                 type: "Tv series",
@@ -35,18 +33,16 @@
             2: {
                 id: 2,
                 movies_id: [1,32,50],
-                user_profile_id:
             },
             3: {
                 id: 3,
                 movies_id: [2],
-                user_profile_id:
             }
 
         },
     ui : {
         loading : false,
-        modal : "modal1",
+        modal : "login_modal",
         ...,
     },
     session : {
