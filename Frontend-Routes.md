@@ -4,7 +4,7 @@
   * App
     *  NavBar
        *  Netflix home logo, Home (default), TV Shows, Movies, Latest, My List
-    * (main competence here)
+    * (main component here)
     *  Footer
 
 * /
